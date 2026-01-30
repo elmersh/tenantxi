@@ -1,0 +1,33 @@
+# Dependencias
+/vendor/
+composer.lock
+
+# PHPUnit
+.phpunit.result.cache
+.phpunit.cache/
+phpunit.xml
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+/coverage/
+.coverage
+clover.xml
+
+# Logs y cache
+*.log
+.php-cs-fixer.cache
+
+# Build
+/build/
+/dist/
+
+nul
